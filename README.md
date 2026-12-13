@@ -37,20 +37,20 @@ npm run build      # production build in dist/
 - All Places search, About, and Suggest a Place modal in the same parchment style.
   **Suggest a Place does not send anything yet**; it says so on submit.
 
-## Publishing for free (Cloudflare Pages)
+## Publishing for free (GitHub Pages)
 
-The site is static files only, so Cloudflare Pages' free plan hosts it (limits: 25 MB per file, 20,000 files;
-the biggest file here is ~7 MB and there are ~250 files).
+The site is static files only, so GitHub Pages hosts it for free at
+**https://jenniferCheng11111.github.io/nyc-recs/**. The workflow in `.github/workflows/deploy.yml` builds it
+(`npm run build` with `BASE_PATH=/nyc-recs/`) and publishes `dist/` on every push to `main`.
 
-1. Push this repo to GitHub (`git push`).
-2. Go to <https://dash.cloudflare.com>, sign up or log in (free), open **Workers & Pages** → **Create** →
-   **Pages** → **Connect to Git**, allow access to GitHub and pick **nyc-recs**.
-3. Settings: project name **nyc-jensrecs**, production branch **main**, framework preset **React (Vite)** (or None),
-   build command **`npm run build`**, build output directory **`dist`**. (Node 22 is picked up from `.node-version`.)
-4. Press **Save and Deploy**. After a couple of minutes it's live at **https://nyc-jensrecs.pages.dev**.
+One-time setup on github.com → the **nyc-recs** repo:
+1. **Settings → General → Danger Zone → Change visibility → Public** (free Pages needs a public repo).
+2. **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+3. Push (or re-run the workflow under **Actions**). The first deploy takes a few minutes.
 
-From then on, every `git push` to main redeploys automatically. The "Add my place" button is not on the
-published site; add places locally, then commit and push `src/data/places.json`.
+Sizes are well inside Pages' limits (100 MB per file, 1 GB per site): the biggest file is ~7 MB, the site ~80 MB.
+The "Add my place" button is not on the published site; add places locally, then commit and push
+`src/data/places.json`.
 
 ## Adding your own places (Jen's Picks)
 

@@ -58,4 +58,5 @@ function myPlaces(): Plugin {
   };
 }
 
-export default defineConfig({ plugins: [react(), myPlaces()] });
+// GitHub Pages serves the site from /nyc-recs/; the deploy workflow sets BASE_PATH. Locally it's just /.
+export default defineConfig({ base: process.env.BASE_PATH || '/', plugins: [react(), myPlaces()] });
