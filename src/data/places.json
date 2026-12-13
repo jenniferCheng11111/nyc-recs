@@ -1,0 +1,139 @@
+[
+  {
+    "id": "gulp-lic",
+    "name": "Gulp",
+    "address": "42-45 27th St, Long Island City, NY",
+    "lon": -73.940659,
+    "lat": 40.748989,
+    "region": "lic",
+    "group": "taiwanese",
+    "source": "jen",
+    "link": "https://maps.app.goo.gl/Cwke4q39zvnRMvug6"
+  },
+  {
+    "id": "lic-piers",
+    "name": "Long Island City Piers",
+    "address": "Center Blvd, Long Island City, NY",
+    "lon": -73.960938,
+    "lat": 40.742085,
+    "region": "lic",
+    "group": "waterfront",
+    "source": "jen"
+  },
+  {
+    "id": "roosevelt-island-ferry",
+    "name": "Roosevelt Island Ferry Landing",
+    "address": "Roosevelt Island, New York, NY",
+    "lon": -73.952843,
+    "lat": 40.756973,
+    "region": "roosevelt-island",
+    "group": "ferries",
+    "source": "jen"
+  },
+  {
+    "id": "her-name-is-han",
+    "name": "Her Name is Han",
+    "address": "17 E 31st St, New York, NY",
+    "lon": -73.98481,
+    "lat": 40.746166,
+    "region": "flatiron",
+    "group": "korean",
+    "source": "jen",
+    "link": "https://maps.app.goo.gl/BR6CyGzHyhQG5t567"
+  },
+  {
+    "id": "high-line",
+    "name": "The High Line",
+    "address": "The High Line, New York, NY",
+    "lon": -74.004891,
+    "lat": 40.747704,
+    "region": "chelsea",
+    "group": "parks",
+    "source": "jen"
+  },
+  {
+    "id": "bryant-park",
+    "name": "Bryant Park",
+    "address": "Bryant Park, New York, NY",
+    "lon": -73.983543,
+    "lat": 40.753751,
+    "region": "midtown",
+    "group": "markets",
+    "source": "jen",
+    "note": "Holiday market is seasonal, check dates before going."
+  },
+  {
+    "id": "union-square",
+    "name": "Union Square Park",
+    "address": "Union Square Park, New York, NY",
+    "lon": -73.990323,
+    "lat": 40.736037,
+    "region": "flatiron",
+    "group": "markets",
+    "source": "jen",
+    "note": "Holiday market is seasonal, check dates before going."
+  },
+  {
+    "id": "sushi-counter",
+    "name": "Sushi Counter",
+    "address": "119 Christopher St, New York, NY 10014",
+    "lon": -74.00559784232911,
+    "lat": 40.73354400149721,
+    "region": "west-village",
+    "group": "japanese",
+    "source": "jen",
+    "link": "https://maps.app.goo.gl/5KF3xKArAUuSDvvM9?g_st=ic"
+  },
+  {
+    "id": "verrazano-basketball-court",
+    "name": "Verrazano Basketball Court",
+    "address": "Liberty Skyline, West New York, NJ 07093",
+    "lon": -74.00330779814783,
+    "lat": 40.78740894937536,
+    "region": "west-new-york-nj",
+    "group": "landmarks",
+    "source": "jen"
+  },
+  {
+    "id": "l-industrie-pizzeria",
+    "name": "L’industrie Pizzeria",
+    "address": "104 Christopher St, New York, NY 10014",
+    "lon": -74.00480081163975,
+    "lat": 40.73339719134689,
+    "region": "west-village",
+    "group": "pizza",
+    "source": "jen",
+    "link": "https://maps.app.goo.gl/3WLZ2PV8Fr14mjhQ9"
+  },
+  {
+    "id": "seaglass-carousel",
+    "name": "SeaGlass Carousel",
+    "address": "Water St & State St, New York",
+    "lon": -74.01501,
+    "lat": 40.70216,
+    "region": "the-battery",
+    "group": "dating",
+    "source": "jen"
+  },
+  {
+    "id": "b-nh-anh-em",
+    "name": "Bánh Anh Em",
+    "address": "99 3rd Ave, New York, NY 10003",
+    "lon": -73.98767084418013,
+    "lat": 40.73240577411175,
+    "region": "east-village",
+    "group": "vietnamese",
+    "source": "jen",
+    "link": "https://maps.app.goo.gl/qVSQKt2PAp6QTGce9"
+  },
+  {
+    "id": "fish-cheeks",
+    "name": "Fish Cheeks",
+    "address": "55 Bond St, New York",
+    "lon": -73.9926,
+    "lat": 40.72581,
+    "region": "greenwich-village",
+    "group": "thai",
+    "source": "jen"
+  }
+]

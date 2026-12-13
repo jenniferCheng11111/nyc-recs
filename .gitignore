@@ -1,0 +1,14 @@
+# dependencies and build output
+node_modules
+dist
+*.tsbuildinfo
+# downloaded map data and intermediate tile data (rebuilt by the scripts)
+.cache
+# local secrets
+.env
+.env.*
+# junk
+.DS_Store
+*.log
+*.tgz
+*.zip
