@@ -1,4 +1,4 @@
-# NYC Atlas
+# NYC Atlas 2026
 
 A pixel-art map of New York with Jen's picks and approved community suggestions.
 React + TypeScript + Vite + plain CSS. No backend yet.
