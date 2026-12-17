@@ -135,5 +135,15 @@
     "region": "greenwich-village",
     "group": "thai",
     "source": "jen"
+  },
+  {
+    "id": "mojo-east",
+    "name": "Mojo East",
+    "address": "85 Stanton St, New York",
+    "lon": -73.98883,
+    "lat": 40.72135,
+    "region": "lower-east-side",
+    "group": "japanese",
+    "source": "jen"
   }
 ]

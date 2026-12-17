@@ -115,4 +115,4 @@ The NTA GeoJSON is the NYC Open Data export of dataset `9nt8-h7nd`.
 
 ## Project brief
 
-The original spec for Claude Code lives in `CLAUDE.md` and `START_HERE.md`.
+The original spec for Claude Code lives in `CLAUDE.md`.
