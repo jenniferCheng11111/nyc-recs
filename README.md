@@ -3,6 +3,8 @@
 A pixel-art map of New York with Jen's picks and approved community suggestions.
 React + TypeScript + Vite + plain CSS. No backend yet.
 
+**▶ Visit the map: https://jennifercheng11111.github.io/nyc-recs/**
+
 ## Run it
 
 ```bash
@@ -40,7 +42,7 @@ npm run build      # production build in dist/
 ## Publishing for free (GitHub Pages)
 
 The site is static files only, so GitHub Pages hosts it for free at
-**https://jenniferCheng11111.github.io/nyc-recs/**. The workflow in `.github/workflows/deploy.yml` builds it
+**https://jennifercheng11111.github.io/nyc-recs/**. The workflow in `.github/workflows/deploy.yml` builds it
 (`npm run build` with `BASE_PATH=/nyc-recs/`) and publishes `dist/` on every push to `main`.
 
 One-time setup on github.com → the **nyc-recs** repo:
